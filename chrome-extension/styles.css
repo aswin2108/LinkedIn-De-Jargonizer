@@ -1,0 +1,112 @@
+/* ─── Summary Card ─────────────────────────────────── */
+
+.dj-summary-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  padding: 8px 12px;
+  margin: 0 0 4px 0;
+  background: #f0f7ff;
+  border-left: 3px solid #0a66c2;
+  border-radius: 0 6px 6px 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Oxygen-Sans, Ubuntu, Cantarell, "Helvetica Neue", sans-serif;
+  font-size: 13px;
+  line-height: 1.45;
+  color: #1a1a1a;
+  max-width: 100%;
+  overflow: hidden;
+  position: relative;
+  transition: background 0.2s ease;
+}
+
+.dj-summary-card[data-confidence="high"] {
+  background: #eaf4e6;
+  border-left-color: #057642;
+}
+
+.dj-summary-card[data-confidence="medium"] {
+  background: #fff7e0;
+  border-left-color: #b8860b;
+}
+
+.dj-summary-card[data-confidence="low"] {
+  background: #f4f4f4;
+  border-left-color: #999;
+}
+
+.dj-icon {
+  flex-shrink: 0;
+  font-size: 14px;
+  line-height: 1.45;
+  user-select: none;
+}
+
+.dj-text {
+  flex: 1;
+  min-width: 0;
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+}
+
+.dj-dismiss {
+  flex-shrink: 0;
+  width: 20px;
+  height: 20px;
+  padding: 0;
+  border: none;
+  background: transparent;
+  color: #666;
+  font-size: 16px;
+  line-height: 1;
+  cursor: pointer;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transition: opacity 0.15s ease, background 0.15s ease;
+  margin-left: 4px;
+  margin-top: -1px;
+}
+
+.dj-summary-card:hover .dj-dismiss {
+  opacity: 1;
+}
+
+.dj-dismiss:hover {
+  background: rgba(0, 0, 0, 0.08);
+  color: #333;
+}
+
+.dj-dismiss:focus-visible {
+  opacity: 1;
+  outline: 2px solid #0a66c2;
+  outline-offset: 1px;
+}
+
+/* ─── Dark mode support (LinkedIn dark theme) ──────── */
+
+.theme--dark .dj-summary-card,
+html[data-theme="dark"] .dj-summary-card {
+  background: #1e2a3a;
+  border-left-color: #70b5f9;
+  color: #e0e0e0;
+}
+
+.theme--dark .dj-summary-card[data-confidence="high"],
+html[data-theme="dark"] .dj-summary-card[data-confidence="high"] {
+  background: #1a2e1a;
+  border-left-color: #5cdb5c;
+}
+
+.theme--dark .dj-dismiss,
+html[data-theme="dark"] .dj-dismiss {
+  color: #bbb;
+}
+
+.theme--dark .dj-dismiss:hover,
+html[data-theme="dark"] .dj-dismiss:hover {
+  background: rgba(255, 255, 255, 0.1);
+  color: #fff;
+}

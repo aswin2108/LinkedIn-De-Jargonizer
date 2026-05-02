@@ -1,0 +1,76 @@
+{
+  "templates": [
+    {
+      "id": "job_new",
+      "keywords": ["excited", "thrilled", "happy", "pleased", "delighted", "proud"],
+      "actionWords": ["announce", "share", "say", "join", "joining", "starting", "begin"],
+      "template": "{PERSON} got a job at {ORG} as {ROLE}",
+      "confidence": "high"
+    },
+    {
+      "id": "job_started",
+      "keywords": ["first day", "day one", "started", "joined", "began"],
+      "actionWords": [],
+      "template": "{PERSON} started as {ROLE} at {ORG}",
+      "confidence": "high"
+    },
+    {
+      "id": "job_accepted",
+      "keywords": ["accepted", "offer", "signed"],
+      "actionWords": [],
+      "template": "{PERSON} accepted an offer at {ORG} as {ROLE}",
+      "confidence": "high"
+    },
+    {
+      "id": "promotion",
+      "keywords": ["promoted", "promotion", "new role", "stepping into", "moved to"],
+      "actionWords": [],
+      "template": "{PERSON} was promoted to {ROLE} at {ORG}",
+      "confidence": "high"
+    },
+    {
+      "id": "internship",
+      "keywords": ["intern", "internship", "summer intern"],
+      "actionWords": [],
+      "template": "{PERSON} started an internship at {ORG} as {ROLE}",
+      "confidence": "high"
+    },
+    {
+      "id": "looking_for_job",
+      "keywords": ["laid off", "looking for", "open to work", "seeking", "searching"],
+      "actionWords": [],
+      "template": "{PERSON} is looking for {ROLE} opportunities",
+      "confidence": "medium"
+    },
+    {
+      "id": "launched",
+      "keywords": ["founded", "launched", "started my own", "built", "created"],
+      "actionWords": [],
+      "template": "{PERSON} launched {ORG}",
+      "confidence": "medium"
+    },
+    {
+      "id": "graduated",
+      "keywords": ["graduated", "graduation", "degree", "completed my"],
+      "actionWords": [],
+      "template": "{PERSON} graduated from {ORG} with a degree in {ROLE}",
+      "confidence": "medium"
+    },
+    {
+      "id": "certification",
+      "keywords": ["certified", "certification", "completed course", "earned"],
+      "actionWords": [],
+      "template": "{PERSON} earned a certification in {ROLE}",
+      "confidence": "medium"
+    },
+    {
+      "id": "general_summary",
+      "keywords": [],
+      "actionWords": [],
+      "template": null,
+      "confidence": "low",
+      "note": "Fallback: use extractive summarization"
+    }
+  ],
+  "entityExtractionPriority": ["PERSON", "ORG", "ROLE"]
+}

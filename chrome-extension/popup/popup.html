@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LinkedIn De-Jargonizer</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header class="header">
+    <span class="logo">✨</span>
+    <h1>De-Jargonizer</h1>
+  </header>
+
+  <main>
+    <!-- Toggle -->
+    <div class="section">
+      <div class="toggle-row">
+        <span>Summarize posts</span>
+        <label class="switch">
+          <input type="checkbox" id="enableToggle" checked>
+          <span class="slider"></span>
+        </label>
+      </div>
+      <p class="hint">Automatically adds plain-language summaries above LinkedIn posts.</p>
+    </div>
+
+    <!-- Stats -->
+    <div class="section stats" id="statsSection" style="display:none;">
+      <div class="stat">
+        <span class="stat-value" id="processedCount">0</span>
+        <span class="stat-label">posts summarized</span>
+      </div>
+    </div>
+
+    <!-- Examples -->
+    <div class="section examples">
+      <h3>What it does</h3>
+      <div class="example-item">
+        <div class="example-before">"I'm thrilled to announce that after an incredible journey..."</div>
+        <div class="example-arrow">→</div>
+        <div class="example-after">John got a job at Google as SDE 2</div>
+      </div>
+      <div class="example-item">
+        <div class="example-before">"I'm excited to share that I have accepted an offer..."</div>
+        <div class="example-arrow">→</div>
+        <div class="example-after">Sarah accepted an offer at Stripe as Product Manager</div>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <small>All processing happens on-device. No data is sent anywhere.</small>
+  </footer>
+
+  <script src="popup.js"></script>
+</body>
+</html>
